@@ -112,3 +112,13 @@ The sex options to offer on the welcome screen and in the user browser
 `"chars"`: these are the characters using in the gecos, the first one is used for creating a gecos but any in the string can be parsed. eg `[32/H]` would parse as `32 Male`
 
 `"colour"`: the colour to set the nick that matches this sex
+
+
+**queryKeys**
+
+The url query parameters to parse for the welcome screen eg `?age=32&sex=M&location=Blackpool`
+
+
+**strings**
+
+Various strings used in the plugin to allow for easier translations. Although I am hoping to replace this with language support in the future
