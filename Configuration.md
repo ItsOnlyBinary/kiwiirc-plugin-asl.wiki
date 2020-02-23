@@ -59,7 +59,6 @@ This controls the showing of a realname field on the startup screen. note only w
 Control if the User Browser button and sidebar are added into kiwiirc.
 
 
-
 **userBrowserIcon**
 
 What [font-awesome 4.7.0](https://fontawesome.com/v4.7.0/icons/) icon shall we use for the User Browser button. default: `"fa-heart"`
