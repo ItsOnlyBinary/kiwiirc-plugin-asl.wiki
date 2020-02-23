@@ -39,6 +39,7 @@
 },
 ```
 
+
 **gecosType**
 
 This controls the style of gecos set to upon connecting, it will attempt to parse both types regardless of this setting
@@ -47,27 +48,32 @@ This controls the style of gecos set to upon connecting, it will attempt to pars
 
 2 - `a s l`
 
+
 **showRealname**
 
 This controls the showing of a realname field on the startup screen. note only works with gecosType: 1
+
 
 **showUserBrowser**
 
 Control if the User Browser button and sidebar are added into kiwiirc.
 
+
 **userBrowserIcon**
 
 What [font-awesome 4.7.0](https://fontawesome.com/v4.7.0/icons/) icon shall we use for the User Browser button. default: `"fa-heart"`
+
 
 **singleLineUserbox**
 
 This will enable a single line in the userbox for asl based off the settings in `singleLineString`
 
+
 **singleLineString**
 
-strings age, sex & location are substituted if the user has these attributes. The string is then joined together using the separator.
+The strings age, sex & location are substituted if the user has these attributes. The string is then joined together using the separator.
 
-eg `32 years Male Blackpool`
+eg `32 years Male Blackpool` or `32 years Male`
 
 ```
 "singleLineString": {
@@ -77,3 +83,32 @@ eg `32 years Male Blackpool`
     "separator": " ",
 },
 ```
+
+
+**ageRanges**
+
+Allows the creation of age ranges to filter by.
+
+_name_: can be any string you like to explain the option
+
+_value_: can be one of the following types
+
+    `strings` are treated as all ages
+
+    `<50`     less than integer
+
+    `>50`     greater than integer
+
+    `25-50`   an inclusive range
+
+**sexes**
+
+The sex options to offer on the welcome screen and in the user browser
+
+`"Male": { "chars": "MH", colour: "#00F" },`
+
+`"Male"`: the string to use for the sex
+
+`"chars"`: these are the characters using in the gecos, the first one is used for creating a gecos but any in the string can be parsed. eg `[32/H]` would parse as `32 Male`
+
+`"colour"`: the colour to set the nick that matches this sex
