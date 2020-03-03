@@ -1,9 +1,11 @@
 ```
 "plugin-asl" : {
+    "localesPath": "static/plugins/plugin-asl/locales",
     "gecosType": 1,
     "showRealname": false,
     "showUserBrowser": true,
     "userBrowserIcon": "fa-heart",
+    "fallbackColour": "default",
     "singleLineUserbox": false,
     "singleLineString": {
         "age": "%a years",
@@ -12,15 +14,15 @@
         "separator": " ",
     },
     "ageRanges": [
-        { "name": "All", "value": "all" },
+        { "name": "_all", "value": "all" },
         { "name": "< 25", "value": "<25" },
         { "name": "25 - 45", "value": "25-46" },
         { "name": "> 45", "value": ">45" },
     ],
     "sexes": {
-        "Male": { "chars": "M", "colour": "#00F" },
-        "Female": { "chars": "F", "colour": "#F0F" },
-        "Other": { "chars": "O", "colour": "#0F0" },
+        "_male": { "chars": "M", "colour": "#00F" },
+        "_female": { "chars": "F", "colour": "#F0F" },
+        "_other": { "chars": "O", "colour": "#0F0" },
     },
     "queryKeys": {
         "age": "age",
@@ -28,17 +30,12 @@
         "location": "location",
         "realname": "realname",
     },
-    "strings": {
-        "age": "Age",
-        "sex": "Sex",
-        "location": "Location",
-        "realname": "Real Name",
-        "info": "Info",
-        "browseUsers": "Browse Users",
-    }
 },
 ```
 
+**localesPath**
+
+url path to the locales directory
 
 **gecosType**
 
@@ -48,26 +45,21 @@ This controls the style of gecos set to upon connecting, it will attempt to pars
 
 2 - `a s l`
 
-
 **showRealname**
 
 This controls the showing of a realname field on the startup screen. note only works with gecosType: 1
-
 
 **showUserBrowser**
 
 Control if the User Browser button and sidebar are added into kiwiirc.
 
-
 **userBrowserIcon**
 
 What [font-awesome 4.7.0](https://fontawesome.com/v4.7.0/icons/) icon shall we use for the User Browser button. default: `"fa-heart"`
 
-
 **singleLineUserbox**
 
 This will enable a single line in the userbox for asl based off the settings in `singleLineString`
-
 
 **singleLineString**
 
@@ -83,7 +75,6 @@ eg `32 years Male Blackpool` or `32 years Male`
     "separator": " ",
 },
 ```
-
 
 **ageRanges**
 
@@ -113,12 +104,6 @@ The sex options to offer on the welcome screen and in the user browser
 
 `"colour"`: the colour to set the nick that matches this sex
 
-
 **queryKeys**
 
 The url query parameters to parse for the welcome screen eg `?age=32&sex=M&location=Blackpool`
-
-
-**strings**
-
-Various strings used in the plugin to allow for easier translations. Although I am hoping to replace this with language support in the future
